@@ -1,3 +1,1 @@
-# ion-mail
-
 [[CLI Usage]]
