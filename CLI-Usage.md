@@ -135,3 +135,78 @@ ion-mail mail move [OPTIONS] <FROM> <TO>
 ```
 ### delete
 This command permanently deletes a message. This action cannot be undone.
+
+Options:
+- `-i, --id <ID>`: The index number(s) of the message(s) to delete. If not provided, multiple messages can be selected interactively.
+- `-f, --folder <FOLDER>`: The folder where the message(s) are in
+
+Usage:
+```bash
+ion-mail mail delete [OPTIONS] --folder <FOLDER>
+```
+
+# Folder
+### list
+Alias: `ls`
+
+Fetches the complete directory tree of your mailbox. This includes standard folders (INBOX, Sent, Trash) and any custom labels or subfolders you have created.
+
+Options:
+- `-s, --stats`: Show the number of messages and unread counts for each folder
+
+Note: Enabling this may take longer as the program must query the status of every folder individually.
+
+Usage:
+```bash
+ion-mail folder list [OPTIONS]
+```
+### view
+This command retrieves the message infos (sender, subject, received date) from the requested folder and displays them in a list. It is the primary way to browse through your Mailboxes.
+
+Arguments:
+- `<FOLDER>`: The name of the folder you open
+
+Options:
+- `-p, --page-size <PAGE_SIZE>`: Number of messages to show per page (default: 20)
+
+Usage:
+```bash
+ion-mail folder view [OPTIONS] <FOLDER>
+```
+### create
+This command adds a new mailbox to your account. You can create top-level folders or subfolders by using the server's delimiter (usually a forward slash or a dot).
+
+Arguments:
+- `<NAME>`: The name of the new folder to be created. Example: 'Projects' or 'Work/Invoices'. Avoid using reserved names like 'INBOX'.
+
+Options:
+- `-p, --parents`: Automatically create parent folders if they don't exist
+
+Usage:
+```bash
+ion-mail folder create [OPTIONS] <NAME>
+```
+### delete
+This action will delete the folder and, depending on your server configuration, may also delete all messages contained within it. This cannot be undone.
+
+Arguments:
+- `[NAME]...`: The name of the folder to delete
+
+Options:
+- `-r, --recursive`: Delete the folder even if it contains subfolders
+- `-y, --yes`: Skip the confirmation
+
+Usage:
+```bash
+ion-mail folder delete [OPTIONS] [NAME]...
+```
+### empty
+This command permanently removes every email inside the target folder while keeping the folder structure intact. This is commonly used to clear out 'Trash' or 'Spam' folders.
+
+Arguments:
+- `<NAME>`: The name of the folder to empty
+
+Usage:
+```bash
+ion-mail folder empty <NAME>
+```
