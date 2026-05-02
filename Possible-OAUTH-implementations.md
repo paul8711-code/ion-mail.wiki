@@ -11,3 +11,5 @@ The last issue is: How will the access token (obtained from OAUTH) be used in th
 imap has a [Trait](https://docs.rs/imap/latest/imap/trait.Authenticator.html) where OAUTH could be implemented.
 
 lettre is (I think) much more straight-forward, as the access token just needs to be obtained and passed into the relay function as the password.
+
+On [this page](https://docs.rs/oauth2/latest/oauth2/#device-authorization-flow) you can see, that the oauth2 crate example not only has the Client ID, but also other things like a Client Secret or some URLs set. Everything except the Client ID should be optional though.
