@@ -13,3 +13,14 @@ imap has a [Trait](https://docs.rs/imap/latest/imap/trait.Authenticator.html) wh
 lettre is (I think) much more straight-forward, as the access token just needs to be obtained and passed into the relay function as the password.
 
 On [this page](https://docs.rs/oauth2/latest/oauth2/#device-authorization-flow) you can see, that the oauth2 crate example not only has the Client ID, but also other things like a Client Secret or some URLs set. Everything except the Client ID should be optional though.
+
+CORRECTION: Not everything except Client ID is optional. Also needed are:
+- auth_uri
+- token_uri
+- device_authorization_url (not sure about this one)
+
+So how can we retrieve those without hardcoding? Well, almost all email provider websites have an "OpenID Connect Discovery Endpoint". The link would look something like this: `https://provider/.well-known/openid-configuration`
+
+Example for Microsoft: https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration
+
+All that needs to be done this way is ask the user for the URL (only this part: https://provider/). How does the user know those URLs? Examples for the "Top 5 most used Mail providers" are given in the Wiki.
