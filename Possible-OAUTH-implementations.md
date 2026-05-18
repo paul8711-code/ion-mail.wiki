@@ -23,4 +23,7 @@ So how can we retrieve those without hardcoding? Well, almost all email provider
 
 Example for Microsoft: https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration
 
+Or simpler (Google):
+https://accounts.google.com/.well-known/openid-configuration
+
 All that needs to be done this way is ask the user for the URL (only this part: https://provider/). How does the user know those URLs? Examples for the "Top 5 most used Mail providers" are given in the Wiki.
