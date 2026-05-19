@@ -17,9 +17,9 @@ lettre is (I think) much more straight-forward, as the access token just needs t
 On [this page](https://docs.rs/oauth2/latest/oauth2/#device-authorization-flow) you can see, that the oauth2 crate example not only has the Client ID, but also other things like a Client Secret or some URLs set. Everything except the Client ID should be optional though.
 
 CORRECTION: Not everything except Client ID is optional. Also needed are:
-- auth_uri
-- token_uri
-- device_authorization_url (not sure about this one)
+- auth_uri (authorization_endpoint)
+- token_uri (token_endpoint)
+- device_authorization_url (device_authorization_endpoint)
 
 So how can we retrieve those without hardcoding? Well, almost all email provider websites have an "OpenID Connect Discovery Endpoint". The link would look something like this: `https://provider/.well-known/openid-configuration`
 
