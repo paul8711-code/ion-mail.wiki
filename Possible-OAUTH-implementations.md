@@ -31,5 +31,3 @@ https://accounts.google.com/.well-known/openid-configuration
 All that needs to be done this way is ask the user for the URL (only this part: https://provider/). How does the user know those URLs? Examples for the "Top 5 most used Mail providers" are given in the Wiki.
 
 Defining what scopes to use is also easy, as those are also in the OIDC Endpoint.
-
-A cool new strategy for the URLs has been found: [Thunderbird Autoconfig](https://autoconfig.thunderbird.net/v1.1/). With this, I don't think I will have to do this crappy OIDC stuff anymore.
