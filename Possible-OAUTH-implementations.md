@@ -1,3 +1,5 @@
+### In progress
+
 I could also note this somewhere in my personal notes but this way _anyone_ can implement OAUTH based on my research.
 
 So for OAUTH a Client ID is needed. And obviously, no one wants to go through every mail provider and register this **Open Source** project, some would even need payment. A different approach is needed. This approach is basically "Bring your own Client ID":
