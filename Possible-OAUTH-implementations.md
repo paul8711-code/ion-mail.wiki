@@ -27,3 +27,5 @@ Or simpler (Google):
 https://accounts.google.com/.well-known/openid-configuration
 
 All that needs to be done this way is ask the user for the URL (only this part: https://provider/). How does the user know those URLs? Examples for the "Top 5 most used Mail providers" are given in the Wiki.
+
+Defining what scopes to use is also easy, as those are also in the OIDC Endpoint.
