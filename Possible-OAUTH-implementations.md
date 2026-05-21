@@ -8,6 +8,8 @@ Users receive a guide which explains to them, how they can get this Client ID. O
 
 And the rest is easy: just get some [Rust crate](https://docs.rs/oauth2/latest/oauth2/) that handles the login flow and done. Right? No, because OAUTH requires a browser at least once. So if a user doesn't have a Desktop Environment, they can't use the program? Instead, some link with some auth code is printed and the user can choose to open that any way they like. See [this](https://datatracker.ietf.org/doc/html/rfc8628) for more info on how that works.
 
+An access token and sometimes even a refresh token will be returned. Everytime the access token is used, the refresh token should be used to get a new one.
+
 The last issue is: How will the access token (obtained from OAUTH) be used in the (already used) [imap](https://docs.rs/imap/latest/imap/) and [lettre](https://docs.rs/lettre/latest/lettre/) crates?
 
 imap has a [Trait](https://docs.rs/imap/latest/imap/trait.Authenticator.html) where OAUTH could be implemented.
