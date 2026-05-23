@@ -15,7 +15,7 @@ ion-mail account add
 ### list
 Alias: `ls`
 
-Displays a list all configured accounts. The currently active account (used by default for mail commands) will be highlighted.
+Displays a list of all configured accounts. The currently active account (used by default for mail commands) will be highlighted.
 
 Usage:
 ```bash
@@ -154,7 +154,7 @@ Fetches the complete directory tree of your mailbox. This includes standard fold
 Options:
 - `-s, --stats`: Show the number of messages and unread counts for each folder
 
-Note: Enabling this may take longer as the program must query the status of every folder individually.
+Note: Enabling this may take longer as the program must query the status of each folder individually.
 
 Usage:
 ```bash
