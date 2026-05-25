@@ -1,1 +1,1 @@
-For regular Users: [[CLI Usage]]
+[[CLI Usage]]
